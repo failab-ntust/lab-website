@@ -9,6 +9,7 @@ import 'swiper/css/autoplay';
 import { useLocale } from '@/i18n/LocaleProvider';
 
 const images = [
+    { label: '115', text: { zh: '🎄115年 期末聚餐', en: '🎄 2026 Year-End Dinner' }, photoCount: 19 },
     {
         label: '114',
         photoCount: 20, // 114 今年總張數（1~20）
@@ -133,7 +134,7 @@ function ImageCarousel() {
                                     left: 0,
                                     width: '100%',
                                     height: '100%',
-                                    objectFit: 'cover',
+                                    objectFit: 'contain',
                                 }}
                             />
                         </Box>

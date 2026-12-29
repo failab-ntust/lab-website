@@ -26,6 +26,7 @@ export const master: Member[] = [
     // MBA
     { grade: 'Master', name: '蕭至苓', class: 'mba', year: '115', imgSrc: '/115/蕭至苓', researchfield: { zh: '討論中...', en: 'Under discussion' }, email: 'M11521014@mail.ntust.edu.tw' },
     { grade: 'Master', name: '蘇立翎', class: 'mba', year: '115', imgSrc: '/115/蘇立翎', researchfield: { zh: '討論中...', en: 'Under discussion' }, email: 'm11521026@mail.ntust.edu.tw' },
+    { grade: 'Master', name: '賴宣諭', class: 'mba', year: '115', imgSrc: '/115/賴宣諭', researchfield: { zh: '討論中...', en: 'Under discussion' }, email: 'm11521004@mail.ntust.edu.tw' },
     { grade: 'Master', name: '鄧書妤', class: 'mba', year: '114', imgSrc: '/114/鄧書妤', researchfield: { zh: '討論中...', en: 'Under discussion' }, email: 'M11421016@mail.ntust.edu.tw'},
     { grade: 'Master', name: '李婷芳', class: 'mba', year: '114', imgSrc: '/114/李婷芳', researchfield: { zh: '個人式AI代理人、使用者感知', en: 'Personal AI Agents, User Perception' }, email: 'M11421003@mail.ntust.edu.tw'},
     { grade: 'Master', name: '尹沛琪', class: 'mba', year: '114', imgSrc: '/114/尹沛琪', researchfield: { zh: '討論中...', en: 'Under discussion' }, email: 'M11421019@mail.ntust.edu.tw'},

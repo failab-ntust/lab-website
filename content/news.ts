@@ -3,6 +3,20 @@ import type { Localized } from '@/i18n/config'
 // 最新消息：新的放最上面，中英文都要填
 export const news: { date: string, content: Localized }[] = [
     {
+        date: '2026/12',
+        content: {
+            zh: '第二十三屆 校園證券投資智慧王 全國大專院校知識競賽 第五名',
+            en: "5th place in the 23rd Campus Securities Investment Wisdom King National Intercollegiate Knowledge Competition.",
+        },
+    },
+    {
+        date: '2026/12',
+        content: {
+            zh: 'Research paper “A framework for temporal anomaly behaviour detection across institutions based on long short-term memory models and scoped zero-knowledge verification” to appear in Enterprise Information Systems',
+            en: "Research paper “A framework for temporal anomaly behaviour detection across institutions based on long short-term memory models and scoped zero-knowledge verification” to appear in Enterprise Information Systems",
+        },
+    },
+    {
         date: '2026/09',
         content: {
             zh: '恭喜本研究團隊獲得國家運動科學中心補助',

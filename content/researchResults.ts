@@ -24,6 +24,10 @@ export const NSTC: Entry[] = [
 // 產學合作案
 export const IndustryCooperation: Entry[] = [
     {
+        zh: '計畫主持人，中華郵政AI 應用發展顧問服務案_AI 專案推動與治理機制 2026/09/24~2028/03/23',
+        en: "Principal Investigator, Chunghwa Post AI Application Development Consulting Services: AI Project Implementation and Governance Mechanisms. 2026/09/24~2028/03/23",
+    },
+    {
         zh: '計畫主持人，以人工智慧建構輕量化羽球上手揮拍能力分級框架 2026/08/01~2027/07/31',
         en: "Principal Investigator, Building a Lightweight AI Framework for Grading Badminton Overhead Stroke Ability. 2026/08/01~2027/07/31",
     },
@@ -94,6 +98,7 @@ export const IndustryCooperation: Entry[] = [
 ]
 
 export const JournalPaper = [
+    "N.-W. Lo, C.-I. Lin, C.-C. Chang, T. L. L. Tran, and Z.-X. Cai. A Framework for Temporal Anomaly Behaviour Detection across Institutions Based on Long Short-Term Memory Models and Scoped Zero-Knowledge Verification. Enterprise Information Systems, 2026. https://doi.org/10.1080/17517575.2026.2772472",
     "C.-C. Chang, Z.-X. Chen, and C.-C. Lin. Food Classification via Vision Transformer with Data Augmentation on Small Datasets. To appear in Journal of Internet Technology. ",
     "C.-C. Chang and M.-H. Lin (2026). Graph contrastive link prediction with theoretical guarantees via model-aware augmentations and structure-aware alignment. Computers and Electrical Engineering, 139:111341.",
     "N.-W. Lo, C.-I Lin, C.-C. Chang*, C.-Y. Chang, and L.-L. Tran (2026). Constructing a Dynamic Trust Assessment Mechanism Combining Zero Knowledge Proof with Unsupervised Learning. Computer Modeling in Engineering and Sciences, 147(1):1-10",
